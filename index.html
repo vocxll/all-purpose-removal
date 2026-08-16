@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All Purpose Junk & Debris Removal — fast, dependable junk removal for homes, businesses, cleanouts, and construction debris.">
+  <title>All Purpose Junk & Debris Removal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+.location-banner {
+  background: #1e5b3a;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+    :root{
+      --ink:#142019; --green:#1e5b3a; --green2:#2d7a4f; --lime:#c9e36b;
+      --cream:#f6f5ef; --white:#fff; --muted:#68736c; --line:#dfe4df;
+      --shadow:0 20px 60px rgba(12,30,20,.12);
+    }
+.logo-image{
+  width:50px;
+  height:50px;
+  object-fit:contain;
+}
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:var(--ink);color:#fff;padding:9px 5%;font-size:13px;display:flex;justify-content:center;gap:28px}
+    .nav{height:82px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.5px}
+    .logo{width:45px;height:45px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.12)}
+    .brand span{display:block}.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--green2);font-weight:800}
+    .navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:700}
+    .navlinks a:hover{color:var(--green2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:13px 20px;font-weight:800;border:0;cursor:pointer;transition:.2s}
+    .btn-primary{background:var(--lime);color:var(--ink)} .btn-primary:hover{transform:translateY(-2px);filter:brightness(.96)}
+    .btn-dark{background:var(--green);color:#fff}.btn-dark:hover{background:#17482e;transform:translateY(-2px)}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;padding:80px 5%;background:linear-gradient(105deg,#f6f5ef 0%,#f6f5ef 54%,#e9eee8 54%,#e9eee8 100%);overflow:hidden}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green2);font-weight:900;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
+    .eyebrow:before{content:"";width:28px;height:3px;background:var(--lime);border-radius:10px}
+    h1{font-size:clamp(46px,6vw,78px);line-height:.98;letter-spacing:-4px;max-width:720px}
+    h1 em{font-style:normal;color:var(--green2)}
+    .hero p{font-size:18px;color:var(--muted);max-width:610px;margin:25px 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .trust{display:flex;gap:24px;margin-top:32px;flex-wrap:wrap}.trust strong{font-size:18px;display:block}.trust span{font-size:12px;color:var(--muted)}
+    .hero-img{height:520px;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:url('https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/504054166_3992912230922070_9009817478366762378_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=108&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=PzdZ-yz2E_AQ7kNvwH_KYbv&_nc_oc=AdpdHos-nVjJF5kLB_tcBCNaeLZO0YWbw65LQxPkmudMOVlrwy81ZvjQrpv2DctqlNc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=SFoYTUdTRWaT1G3PivSldA&_nc_ss=7a2a8&oh=00_AQHf2P13IpngbXIbnXEyKs8J1QK3QI1-w17QTiKo8o7XSg&oe=6A86ACEA') center/cover}
+    .hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,25,17,.48),transparent 55%)}
+    .badge{position:absolute;z-index:2;left:24px;bottom:24px;background:#fff;padding:17px 20px;border-radius:14px;box-shadow:0 10px 35px rgba(0,0,0,.16)}
+    .badge b{font-size:22px}.badge small{display:block;color:var(--muted)}
+    section{padding:95px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-head h2{font-size:44px;letter-spacing:-2px;line-height:1.05}.section-head p{color:var(--muted);max-width:500px}
+    .services{background:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--cream);border:1px solid var(--line);padding:30px;border-radius:18px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);background:#fff}
+    .icon{width:48px;height:48px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:22px;margin-bottom:20px}
+    .card h3{font-size:21px;margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .photo{min-height:480px;border-radius:24px;background:url('https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/655021175_122164786892816177_623539004772597972_n.jpg?stp=dst-jpg_tt6&cstp=mx1114x1440&ctp=s1114x1440&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qgOlbiyNukQQ7kNvwED5707&_nc_oc=AdoxlWsAAWWCy25FHa2urSZIBwNecXtNWKQqieaAp6eakxSa6yXk9LzklTF7TW_l79w&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=F9MKCkT8YFZYcVY602gShA&_nc_ss=7a2a8&oh=00_AQEpm5g1XTP3cnGM2GbyH5_B4lcMEc6IqY3gU_YG_JGdZg&oe=6A86B724') center/cover;box-shadow:var(--shadow)}
+    .checks{list-style:none;margin:25px 0 30px;display:grid;gap:13px}.checks li{font-weight:700}.checks li:before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--lime);margin-right:10px;font-size:13px}
+    .process{background:var(--green);color:#fff}.process .section-head p{color:#cdd9d1}.process .eyebrow{color:var(--lime)}
+    .steps .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.13);color:#fff}.steps .card p{color:#cdd9d1}.number{font-size:13px;font-weight:900;color:var(--lime);letter-spacing:2px;margin-bottom:20px}
+    .reviews{background:#f0f2ec}.review{background:#fff}.stars{color:#d69b16;letter-spacing:2px;margin-bottom:12px}.review p{font-size:16px;margin-bottom:20px}.review b{font-size:13px}
+    .cta{margin:95px 5%;border-radius:25px;padding:60px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden;position:relative}.cta:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;right:-80px;top:-130px;background:var(--green);opacity:.55}.cta>*{position:relative;z-index:1}.cta h2{font-size:43px;line-height:1.05;letter-spacing:-2px}.cta p{color:#c9d0cb;margin-top:12px}
+    footer{background:#0d1711;color:#c8d0ca;padding:50px 5% 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-bottom:35px;border-bottom:1px solid rgba(255,255,255,.1)}footer h3{color:#fff;margin-bottom:12px}footer a:hover{color:var(--lime)}.copyright{padding-top:20px;font-size:12px;color:#87938a}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.58);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}.modal.open{display:flex}.modal-box{background:#fff;max-width:540px;width:100%;border-radius:20px;padding:32px;position:relative}.close{position:absolute;right:18px;top:15px;border:0;background:none;font-size:25px;cursor:pointer}
+    form{display:grid;gap:13px;margin-top:20px}input,textarea,select{width:100%;padding:14px;border:1px solid var(--line);border-radius:9px;font:inherit}textarea{min-height:110px;resize:vertical}
+    @media(max-width:850px){.navlinks{display:none}.hero,.split{grid-template-columns:1fr}.hero{padding-top:55px}.hero-img{height:380px;margin-top:35px}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.cta{display:block}.cta .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr 1fr}.topbar{font-size:11px}}
+    @media(max-width:520px){h1{letter-spacing:-2px}.hero{min-height:auto}.hero-img{height:320px}.footer-grid{grid-template-columns:1fr}.cta{margin:50px 4%;padding:35px 25px}.cta h2{font-size:34px}}
+  </style>
+</head>
+<body>
+ <div class="topbar">
+  <span>📍 Located in Hanceville, Alabama</span>
+  <span>✓ Fast & Dependable Service</span>
+  <span>✓ Residential & Commercial</span>
+  <span>✓ Free Estimates</span>
+</div>
+  <nav class="nav">
+    <a class="brand" href="#">
+     <img class="logo-image" src="https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/748787084_122179636580816177_3614038734391333904_n.jpg?stp=dst-jpg_tt6&cstp=mx1049x1050&ctp=s1049x1050&_nc_cat=101&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=FbIiFKsfEF8Q7kNvwGChu9i&_nc_oc=AdphBKULpefJF8PTHqxNyAu5czJge9LW5Q08w8ww26-yYGKc3Tj5_Ze9w2DNP4pfL-Y&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=y_BBanQoYYLZrulz7Dby_Q&_nc_ss=7a2a8&oh=00_AQGF6VB31oVLG-hFqXEp_Uzn0N7sJa6ec0K0F-KW49wZgA&oe=6A868EC4" alt="All Purpose Junk & Debris Removal">
+      <div>ALL PURPOSE<small>JUNK & DEBRIS REMOVAL</small></div>
+    </a>
+    <div class="navlinks">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">How It Works</a><a href="#reviews">Reviews</a>
+      <button class="btn btn-dark" onclick="openModal()">Get a Free Quote</button>
+    </div>
+    <a class="btn btn-dark" href="tel:+10000000000">Call Now</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Junk removal done right</div>
+        <h1>Clear the clutter.<br><em>Keep your space.</em></h1>
+        <p>Professional junk and debris removal for homes, businesses, cleanouts, renovations, and everything in between. We do the heavy lifting so you don't have to.</p>
+        <div class="actions">
+          <button class="btn btn-dark" onclick="openModal()">Get My Free Quote →</button>
+          <a class="btn" style="border:1px solid var(--line)" href="#services">Explore Services</a>
+        </div>
+        <div class="trust">
+          <div><strong>★★★★★</strong><span>Customer focused</span></div>
+          <div><strong>Fast</strong><span>Flexible scheduling</span></div>
+          <div><strong>Local</strong><span>Friendly service</span></div>
+        </div>
+      </div>
+      <div class="hero-img"><div class="badge"><b>Ready when you are.</b><small>Book your cleanup today.</small></div></div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-head"><div><div class="eyebrow">What we haul</div><h2>One call.<br>Less clutter.</h2></div><p>From a single unwanted item to a full property cleanout, our team can help get the job finished quickly and professionally.</p></div>
+      <div class="grid">
+        <div class="card"><div class="icon">⌂</div><h3>Residential Junk</h3><p>Furniture, appliances, boxes, garage clutter, household items, and general unwanted junk.</p></div>
+        <div class="card"><div class="icon">▦</div><h3>Construction Debris</h3><p>Cleanup after remodeling and projects, including lumber, drywall, flooring, and job-site debris.</p></div>
+        <div class="card"><div class="icon">▣</div><h3>Property Cleanouts</h3><p>Estate, rental, foreclosure, move-out, garage, attic, basement, and whole-property cleanouts.</p></div>
+        <div class="card"><div class="icon">↗</div><h3>Yard Debris</h3><p>Branches, brush, storm debris, outdoor clutter, and other removable yard waste.</p></div>
+        <div class="card"><div class="icon">▤</div><h3>Business Junk</h3><p>Office furniture, equipment, retail cleanouts, storage spaces, and commercial debris.</p></div>
+        <div class="card"><div class="icon">＋</div><h3>And More</h3><p>Not sure if we take it? Give us a call and we'll help you figure out the best way to clear it out.</p></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="split">
+        <div class="photo"></div>
+        <div>
+          <div class="eyebrow">Why All Purpose</div>
+          <h2 style="font-size:46px;line-height:1.05;letter-spacing:-2px">We make cleanup the easy part.</h2>
+          <p style="color:var(--muted);margin-top:18px">All Purpose Junk & Debris Removal is built around simple service: show up when we say we will, work hard, treat your property with respect, and leave the area looking better than we found it.</p>
+          <ul class="checks">
+            <li>Upfront, straightforward quotes</li>
+            <li>Friendly, professional service</li>
+            <li>We handle the lifting and loading</li>
+            <li>Residential and commercial jobs</li>
+            <li>Flexible scheduling</li>
+          </ul>
+          <button class="btn btn-dark" onclick="openModal()">Request a Quote</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="section-head"><div><div class="eyebrow">Simple process</div><h2>From messy to cleared.</h2></div><p>Getting started takes only a few minutes. Tell us what you need removed and we'll take it from there.</p></div>
+      <div class="grid steps">
+        <div class="card"><div class="number">01 / REQUEST</div><h3>Tell us what you need</h3><p>Call, text, or submit the quote form with a few details about your cleanup.</p></div>
+        <div class="card"><div class="number">02 / SCHEDULE</div><h3>Pick a time</h3><p>We'll work with you to find a convenient time for your removal service.</p></div>
+        <div class="card"><div class="number">03 / CLEAR</div><h3>We do the heavy lifting</h3><p>Our crew loads the junk and debris, cleans up the work area, and gets it out of your way.</p></div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="section-head"><div><div class="eyebrow">Customer feedback</div><h2>Good service<br>speaks loudly.</h2></div><p>See what some of our happy and satisfied customers had to say.</p></div>
+      <div class="grid">
+        <div class="card review"><div class="stars">★★★★★</div><p>“I can not say enough about this company and how great they are. I talked to them yesterday and they were here by 7 this morning and had my yard looking great again in less than a hour even in the rain. I am impressed by not only the job he … More
+”</p><b>— April Nicole</b></div>
+        <div class="card review"><div class="stars">★★★★★</div><p>“These guys are great! They showed up very quickly even on such a short notice. I was very impressed with their work ethic, very polite and courteous, I will definitely be using them again and also referring them to friends or family. Thanks guy's for a job well done.”</p><b>— Heath Smith</b></div>
+        <div class="card review"><div class="stars">★★★★★</div><p>“Great to work with! Quick to get in touch with and they were able to show up the same day! Extremely efficient and friendly! Will definitely being using again in the future”</p><b>— Anna Garmon</b></div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <div><h2>Ready to get your space back?</h2><p>Tell us what needs to go and we'll help you get it cleared.</p></div>
+      <button class="btn btn-primary" onclick="openModal()">Get a Free Quote →</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="brand"><div class="logo">AP</div><div style="color:#fff">ALL PURPOSE<small style="color:var(--lime)">JUNK & DEBRIS REMOVAL</small></div></div><p style="margin-top:15px;max-width:360px">Professional junk and debris removal with dependable service and a clean finish.</p></div>
+      <div><h3>Quick Links</h3><p><a href="#services">Services</a></p><p><a href="#about">About</a></p><p><a href="#process">How It Works</a></p><p><a href="#reviews">Reviews</a></p></div>
+      <div><h3>Contact</h3><p>Phone: <a href="tel:+10000000000">(256) 590 6106</a></p><p>Email: <a href="mailto:info@allpurposejunk.com">info@allpurposejunk.com</a></p><p>Serving your local area</p></div>
+    </div>
+    <div class="copyright">© 2026 All Purpose Junk & Debris Removal. All rights reserved.</div>
+  </footer>
+
+  <div class="modal" id="quoteModal" onclick="if(event.target===this)closeModal()">
+    <div class="modal-box">
+      <button class="close" onclick="closeModal()">×</button>
+      <div class="eyebrow">Free estimate</div>
+      <h2 style="font-size:34px;line-height:1.05">Tell us what needs to go.</h2>
+      <p style="color:var(--muted);margin-top:8px">Fill this out and the business can follow up with you.</p>
+      <form onsubmit="submitForm(event)">
+        <input required placeholder="Your name">
+        <input required type="tel" placeholder="Phone number">
+        <input type="email" placeholder="Email address">
+        <select><option>What do you need removed?</option><option>Household junk</option><option>Construction debris</option><option>Property cleanout</option><option>Yard debris</option><option>Business junk</option><option>Other</option></select>
+        <textarea placeholder="Tell us a little about the job..."></textarea>
+        <button class="btn btn-dark" type="submit">Request My Quote</button>
+      </form>
+      <p id="formMsg" style="display:none;color:var(--green2);font-weight:700;margin-top:14px">Thanks! Your request is ready to be connected to the business's email or CRM.</p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(){document.getElementById('quoteModal').classList.add('open')}
+    function closeModal(){document.getElementById('quoteModal').classList.remove('open')}
+    function submitForm(e){e.preventDefault();document.getElementById('formMsg').style.display='block';e.target.reset()}
+  </script>
+</body>
+</html>
