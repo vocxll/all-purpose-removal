@@ -87,7 +87,7 @@ img {
   overflow:hidden;
   box-shadow:var(--shadow);
   position:relative;
-  background:url('hero.jpg') center/cover no-repeat;
+  background:#dfe7e1 url('hero.jpg') center/cover no-repeat;
 }
     .hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,25,17,.48),transparent 55%)}
     .badge{position:absolute;z-index:2;left:24px;bottom:24px;background:#fff;padding:17px 20px;border-radius:14px;box-shadow:0 10px 35px rgba(0,0,0,.16)}
@@ -101,7 +101,7 @@ img {
   .photo{
   min-height:480px;
   border-radius:24px;
-  background:url('why-us.jpg') center/cover no-repeat;
+  background:#dfe7e1 url('why-us.jpg') center/cover no-repeat;
   box-shadow:var(--shadow);
 }
     .checks{list-style:none;margin:25px 0 30px;display:grid;gap:13px}.checks li{font-weight:700}.checks li:before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--lime);margin-right:10px;font-size:13px}
@@ -112,8 +112,8 @@ img {
     footer{background:#0d1711;color:#c8d0ca;padding:50px 5% 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-bottom:35px;border-bottom:1px solid rgba(255,255,255,.1)}footer h3{color:#fff;margin-bottom:12px}footer a:hover{color:var(--lime)}.copyright{padding-top:20px;font-size:12px;color:#87938a}
     .modal{position:fixed;inset:0;background:rgba(0,0,0,.58);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}.modal.open{display:flex}.modal-box{background:#fff;max-width:540px;width:100%;border-radius:20px;padding:32px;position:relative}.close{position:absolute;right:18px;top:15px;border:0;background:none;font-size:25px;cursor:pointer}
     form{display:grid;gap:13px;margin-top:20px}input,textarea,select{width:100%;padding:14px;border:1px solid var(--line);border-radius:9px;font:inherit}textarea{min-height:110px;resize:vertical}
-    @media(max-width:850px){.navlinks{display:none}.hero,.split{grid-template-columns:1fr}.hero{padding-top:55px}.hero-img{height:380px;margin-top:35px}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.cta{display:block}.cta .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr 1fr}.topbar{font-size:11px}}
-    @media(max-width:520px){h1{letter-spacing:-2px}.hero{min-height:auto}.hero-img{height:320px}.footer-grid{grid-template-columns:1fr}.cta{margin:50px 4%;padding:35px 25px}.cta h2{font-size:34px}}
+    @media(max-width:850px){.navlinks{display:none}.hero,.split{grid-template-columns:1fr}.hero{padding-top:55px}.hero-img{height:380px;width:100%;margin-top:35px;background-size:cover;background-position:center}.photo{min-height:380px;width:100%;background-size:cover;background-position:center}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.cta{display:block}.cta .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr 1fr}.topbar{font-size:11px}}
+    @media(max-width:520px){h1{letter-spacing:-2px}.hero{min-height:auto}.hero-img{height:320px;min-height:320px}.photo{min-height:320px}.footer-grid{grid-template-columns:1fr}.cta{margin:50px 4%;padding:35px 25px}.cta h2{font-size:34px}}
   </style>
 </head>
 <body>
@@ -214,7 +214,7 @@ img {
     <div class="footer-grid">
       <div><div class="brand"><img class="footer-logo" src="https://mail.google.com/mail/u/0?ui=2&ik=192514bb79&attid=0.1&permmsgid=msg-a:r8454552985123861140&th=1a00bfc2780a9010&view=fimg&fur=ip&permmsgid=msg-a:r8454552985123861140&sz=s0-l75-ft&attbid=ANGjdJ_kJII8hEYNEYxBMPV1t12RlASfFtawlYyKqiJayK8HVOsT2MCJZ16zNIxgI-Tao8rsLI0BYFH9RZxCaxsn5W1aClwxUYflBJCAzkI6-7M3mCCmFsYrer63f4k&disp=emb&realattid=ii_1a00bfc1c2ddab48971&zw" alt="All Purpose Junk & Debris Removal"><div style="color:#fff">ALL PURPOSE<small style="color:var(--lime)">JUNK & DEBRIS REMOVAL LLC</small></div></div><p style="margin-top:15px;max-width:360px">Professional junk and debris removal with dependable service and a clean finish.</p></div>
       <div><h3>Quick Links</h3><p><a href="#services">Services</a></p><p><a href="#about">About</a></p><p><a href="#process">How It Works</a></p><p><a href="#reviews">Reviews</a></p></div>
-      <div><h3>Contact</h3><p>Phone: <a href="tel:+10000000000">(256) 590 6106</a></p><p>Email: <a href="mailto:info@allpurposeremoval.com">info@allpurposeremoval.com</a></p><p>Serving your local area</p></div>
+      <div><h3>Contact</h3><p>Phone: <a href="tel:2565906106">(256) 590 6106</a></p><p>Email: <a href="mailto:info@allpurposeremoval.com">info@allpurposeremoval.com</a></p><p>Serving your local area</p></div>
     </div>
     <div class="copyright">© 2026 All Purpose Junk & Debris Removal LLC. All rights reserved.</div>
   </footer>
@@ -236,9 +236,6 @@ img {
       <p id="formMsg" style="display:none;color:var(--green2);font-weight:700;margin-top:14px">Thanks! Your request is ready to be connected to the business's email or CRM.</p>
     </div>
   </div>
-  <a href="mailto:info@allpurposeremoval.com">
-  info@allpurposeremoval.com
-</a>
   <script>
     function openModal(){document.getElementById('quoteModal').classList.add('open')}
     function closeModal(){document.getElementById('quoteModal').classList.remove('open')}
