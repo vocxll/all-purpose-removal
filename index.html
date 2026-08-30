@@ -134,7 +134,9 @@ img {
       <a href="#services">Services</a><a href="#about">About</a><a href="#process">How It Works</a><a href="#reviews">Reviews</a>
       <button class="btn btn-dark" onclick="openModal()">Get a Free Quote</button>
     </div>
-    <a class="btn btn-dark" href="tel:2565906106">Call Now</a>
+   <button class="btn btn-dark" onclick="openContactModal()">
+  Call or Text
+</button>
   </nav>
 
   <main>
@@ -247,6 +249,55 @@ img {
     function openModal(){document.getElementById('quoteModal').classList.add('open')}
     function closeModal(){document.getElementById('quoteModal').classList.remove('open')}
     function submitForm(e){e.preventDefault();document.getElementById('formMsg').style.display='block';e.target.reset()}
+    function openModal(){
+  document.getElementById('quoteModal').classList.add('open')
+}
+    function openContactModal() {
+  document.getElementById('contactModal').classList.add('open');
+}
+
+function closeContactModal() {
+  document.getElementById('contactModal').classList.remove('open');
+}
   </script>
+<!-- CALL OR TEXT MODAL -->
+<div class="modal" id="contactModal" onclick="if(event.target === this) closeContactModal()">
+
+  <div class="modal-box">
+
+    <button class="close" onclick="closeContactModal()">×</button>
+
+    <div class="eyebrow">Contact All Purpose</div>
+
+    <h2 style="font-size:34px;line-height:1.05;">
+      How would you like to contact us?
+    </h2>
+
+    <p style="color:var(--muted);margin-top:10px;">
+      Give us a call or send us a text.
+    </p>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:25px;">
+
+      <a
+        class="btn btn-dark"
+        href="tel:2565906106"
+      >
+        📞 Call Us
+      </a>
+
+      <a
+        class="btn btn-primary"
+        href="sms:2565906106"
+      >
+        💬 Text Us
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+  
 </body>
 </html>
