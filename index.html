@@ -236,7 +236,47 @@ img {
       <div class="eyebrow">Free estimate</div>
       <h2 style="font-size:34px;line-height:1.05">Tell us what needs to go.</h2>
       <p style="color:var(--muted);margin-top:8px">Fill this out and the business can follow up with you.</p>
-      <form onsubmit="submitForm(event)">
+    <form onsubmit="sendQuoteText(event)">
+
+  <input
+    id="quoteName"
+    required
+    placeholder="Your name"
+  >
+
+  <input
+    id="quotePhone"
+    required
+    type="tel"
+    placeholder="Phone number"
+  >
+
+  <input
+    id="quoteEmail"
+    type="email"
+    placeholder="Email address"
+  >
+
+  <select id="quoteType">
+    <option>What do you need removed?</option>
+    <option>Household junk</option>
+    <option>Construction debris</option>
+    <option>Property cleanout</option>
+    <option>Yard debris</option>
+    <option>Business junk</option>
+    <option>Other</option>
+  </select>
+
+  <textarea
+    id="quoteDetails"
+    placeholder="Tell us a little about the job..."
+  ></textarea>
+
+  <button class="btn btn-dark" type="submit">
+    Request My Quote →
+  </button>
+
+</form>
         <input required placeholder="Your name">
         <input required type="tel" placeholder="Phone number">
         <input type="email" placeholder="Email address">
@@ -250,7 +290,28 @@ img {
   <script>
     function openModal(){document.getElementById('quoteModal').classList.add('open')}
     function closeModal(){document.getElementById('quoteModal').classList.remove('open')}
-    function submitForm(e){e.preventDefault();document.getElementById('formMsg').style.display='block';e.target.reset()}
+   function sendQuoteText(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("quoteName").value;
+  const phone = document.getElementById("quotePhone").value;
+  const email = document.getElementById("quoteEmail").value;
+  const type = document.getElementById("quoteType").value;
+  const details = document.getElementById("quoteDetails").value;
+
+  const message =
+`Hi! I'd like to get a free junk removal quote.
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+What I need removed: ${type}
+Job details: ${details}`;
+
+  const smsLink = "sms:2565906106?body=" + encodeURIComponent(message);
+
+  window.location.href = smsLink;
+}
     function openModal(){
   document.getElementById('quoteModal').classList.add('open')
 }
