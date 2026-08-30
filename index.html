@@ -9,6 +9,80 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
+
+.before-after {
+  background: #fff;
+}
+
+.before-after-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ba-card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(12,30,20,.08);
+}
+
+.ba-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.ba-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.ba-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ba-label {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(20,32,25,.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.ba-info {
+  padding: 20px;
+}
+
+.ba-info h3 {
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.ba-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media(max-width:850px) {
+  .before-after-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ba-image {
+    height: 200px;
+  }
+}
+    
 .footer-logo {
   width: 50px;
   height: 50px;
@@ -196,6 +270,93 @@ img {
       </div>
     </section>
 
+<section class="before-after" id="before-after">
+
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Before & After</div>
+      <h2>See the difference.</h2>
+    </div>
+
+    <p>
+      A look at some of the spaces we've helped clear and clean up.
+    </p>
+  </div>
+
+  <div class="before-after-grid">
+
+    <!-- PROJECT 1 -->
+    <div class="ba-card">
+      <div class="ba-images">
+
+        <div class="ba-image">
+          <img src="before-1.jpg" alt="Before junk removal">
+          <span class="ba-label">Before</span>
+        </div>
+
+        <div class="ba-image">
+          <img src="after-1.jpg" alt="After junk removal">
+          <span class="ba-label">After</span>
+        </div>
+
+      </div>
+
+      <div class="ba-info">
+        <h3>Property Cleanup</h3>
+        <p>Before and after a completed junk removal project.</p>
+      </div>
+    </div>
+
+
+    <!-- PROJECT 2 -->
+    <div class="ba-card">
+      <div class="ba-images">
+
+        <div class="ba-image">
+          <img src="before-2.jpg" alt="Before debris removal">
+          <span class="ba-label">Before</span>
+        </div>
+
+        <div class="ba-image">
+          <img src="after-2.jpg" alt="After debris removal">
+          <span class="ba-label">After</span>
+        </div>
+
+      </div>
+
+      <div class="ba-info">
+        <h3>Debris Removal</h3>
+        <p>Before and after debris was removed from the property.</p>
+      </div>
+    </div>
+
+
+    <!-- PROJECT 3 -->
+    <div class="ba-card">
+      <div class="ba-images">
+
+        <div class="ba-image">
+          <img src="before-3.jpg" alt="Before cleanout">
+          <span class="ba-label">Before</span>
+        </div>
+
+        <div class="ba-image">
+          <img src="after-3.jpg" alt="After cleanout">
+          <span class="ba-label">After</span>
+        </div>
+
+      </div>
+
+      <div class="ba-info">
+        <h3>Cleanout Project</h3>
+        <p>Before and after a completed cleanout.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+    
     <section class="process" id="process">
       <div class="section-head"><div><div class="eyebrow">Simple process</div><h2>From messy to cleared.</h2></div><p>Getting started takes only a few minutes. Tell us what you need removed and we'll take it from there.</p></div>
       <div class="grid steps">
