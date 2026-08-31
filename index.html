@@ -617,39 +617,7 @@ img {
       <p id="formMsg" style="display:none;color:var(--green2);font-weight:700;margin-top:14px">Thanks! Your request is ready to be connected to the business's email or CRM.</p>
     </div>
   </div>
-  <script>
-    function openModal(){document.getElementById('quoteModal').classList.add('open')}
-    function closeModal(){document.getElementById('quoteModal').classList.remove('open')}
-   function sendQuoteText(e) {
-  e.preventDefault();
 
-  const name = document.getElementById("quoteName").value;
-  const phone = document.getElementById("quotePhone").value;
-  const email = document.getElementById("quoteEmail").value;
-  const type = document.getElementById("quoteType").value;
-  const details = document.getElementById("quoteDetails").value;
-
-  const message =
-`Hi! I'd like to get a free junk removal quote.
-
-Name: ${name}
-Phone: ${phone}
-Email: ${email}
-What I need removed: ${type}
-Job details: ${details}`;
-
-  const smsLink = "sms:2565906106?body=" + encodeURIComponent(message);
-
-  window.location.href = smsLink;
-}
-
-    function toggleFAQ(button) {
-  const item = button.parentElement;
-
-  item.classList.toggle("active");
-}
-    
-  </script>
 <!-- CALL OR TEXT MODAL -->
 <div class="modal" id="contactModal" onclick="if(event.target === this) closeContactModal()">
 
@@ -688,6 +656,54 @@ Job details: ${details}`;
   </div>
 
 </div>
+  
+ <script>
+
+function openModal() {
+  document.getElementById("quoteModal").classList.add("open");
+}
+
+function closeModal() {
+  document.getElementById("quoteModal").classList.remove("open");
+}
+
+function openContactModal() {
+  document.getElementById("contactModal").classList.add("open");
+}
+
+function closeContactModal() {
+  document.getElementById("contactModal").classList.remove("open");
+}
+
+function sendQuoteText(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("quoteName").value;
+  const phone = document.getElementById("quotePhone").value;
+  const email = document.getElementById("quoteEmail").value;
+  const type = document.getElementById("quoteType").value;
+  const details = document.getElementById("quoteDetails").value;
+
+  const message =
+`Hi! I'd like to get a free junk removal quote.
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+What I need removed: ${type}
+Job details: ${details}`;
+
+  window.location.href =
+    "sms:2565906106?body=" + encodeURIComponent(message);
+}
+
+function toggleFAQ(button) {
+  const item = button.parentElement;
+  item.classList.toggle("active");
+}
+
+</script>
+
   
 </body>
 </html>
