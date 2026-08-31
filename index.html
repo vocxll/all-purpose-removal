@@ -438,13 +438,7 @@ img {
   </button>
 
 </form>
-        <input required placeholder="Your name">
-        <input required type="tel" placeholder="Phone number">
-        <input type="email" placeholder="Email address">
-        <select><option>What do you need removed?</option><option>Household junk</option><option>Construction debris</option><option>Property cleanout</option><option>Yard debris</option><option>Business junk</option><option>Other</option></select>
-        <textarea placeholder="Tell us a little about the job..."></textarea>
-        <button class="btn btn-dark" type="submit">Request My Quote</button>
-      </form>
+     
       <p id="formMsg" style="display:none;color:var(--green2);font-weight:700;margin-top:14px">Thanks! Your request is ready to be connected to the business's email or CRM.</p>
     </div>
   </div>
@@ -473,16 +467,7 @@ Job details: ${details}`;
 
   window.location.href = smsLink;
 }
-    function openModal(){
-  document.getElementById('quoteModal').classList.add('open')
-}
-    function openContactModal() {
-  document.getElementById('contactModal').classList.add('open');
-}
-
-function closeContactModal() {
-  document.getElementById('contactModal').classList.remove('open');
-}
+ 
   </script>
 <!-- CALL OR TEXT MODAL -->
 <div class="modal" id="contactModal" onclick="if(event.target === this) closeContactModal()">
