@@ -10,6 +10,74 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
 
+/* FAQ SECTION */
+.faqs {
+  background: #fff;
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 22px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.faq-question span {
+  font-size: 24px;
+  transition: transform .2s ease;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 22px 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg);
+}
+
+@media(max-width:600px) {
+  .faq-question {
+    font-size: 15px;
+    padding: 18px;
+  }
+
+  .faq-answer {
+    padding: 0 18px 18px;
+  }
+}
+    
 .before-after {
   background: #fff;
 }
@@ -205,7 +273,7 @@ img {
       <div>ALL PURPOSE<small>JUNK & DEBRIS REMOVAL LLC</small></div>
     </a>
     <div class="navlinks">
-      <a href="#services">Services</a><a href="#about">About</a><a href="#process">How It Works</a><a href="#reviews">Reviews</a>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#process">How It Works</a><a href="#reviews">Reviews</a><a href="#faqs">FAQs</a>
      <a class="btn btn-dark" href="sms:2565906106">
   Get My Free Quote →
 </a>
@@ -376,6 +444,114 @@ img {
       </div>
     </section>
 
+    <section class="faqs" id="faqs">
+
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Frequently Asked Questions</div>
+      <h2>Got questions?<br>We've got answers.</h2>
+    </div>
+
+    <p>
+      Here are some common questions about our junk and debris removal services.
+    </p>
+  </div>
+
+  <div class="faq-list">
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        What types of junk do you remove?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        We remove a wide variety of household junk, furniture, appliances,
+        yard debris, construction debris, business junk, and other unwanted items.
+        If you're not sure whether we can take something, give us a call.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        Do you offer free estimates?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Yes. Contact us with some information about your job and we'll help
+        you get an estimate for your junk removal needs.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        Do I have to move the junk myself?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        No. We handle the lifting and loading so you don't have to do the
+        heavy lifting yourself.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        Do you remove construction debris?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Yes. We can help with many types of construction and renovation debris,
+        including lumber, drywall, flooring, and other removable job-site debris.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        Do you do residential and commercial jobs?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Yes. We provide junk and debris removal for both residential and
+        commercial customers.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        How do I schedule a pickup?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        You can call or text us at (256) 590-6106 to discuss your project
+        and find a convenient time.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        What areas do you serve?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        We are located in Hanceville, Alabama and serve customers in the
+        surrounding local area. Contact us to see if we service your location.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(this)">
+        What if I'm not sure if you take my item?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        No problem. Give us a call or text us and tell us what you need removed.
+        We'll help you figure out the best way to handle it.
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
     <div class="cta">
       <div><h2>Ready to get your space back?</h2><p>Tell us what needs to go and we'll help you get it cleared.</p></div>
       <button class="btn btn-primary" onclick="openModal()">Get a Free Quote →</button>
@@ -467,7 +643,13 @@ Job details: ${details}`;
 
   window.location.href = smsLink;
 }
- 
+
+    function toggleFAQ(button) {
+  const item = button.parentElement;
+
+  item.classList.toggle("active");
+}
+    
   </script>
 <!-- CALL OR TEXT MODAL -->
 <div class="modal" id="contactModal" onclick="if(event.target === this) closeContactModal()">
